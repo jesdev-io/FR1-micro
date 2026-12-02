@@ -9006,7 +9006,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "055e8fff-4057-41eb-854a-567d25e983bd")
-		(property "Reference" "C21"
+		(property "Reference" "C9"
 			(at 316.992 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9070,7 +9070,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "C21")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -9088,7 +9088,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a1c6d16-42c5-49ab-9eac-4c64c91e5ec8")
-		(property "Reference" "BT2"
+		(property "Reference" "BT1"
 			(at 206.3115 207.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9183,7 +9183,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "BT2")
+					(reference "BT1")
 					(unit 1)
 				)
 			)
@@ -9200,7 +9200,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e4cda93-1f39-4688-a3ee-fe88445870b8")
-		(property "Reference" "R26"
+		(property "Reference" "R8"
 			(at 247.65 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9262,7 +9262,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "R26")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -9280,7 +9280,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e69d55a-c9c8-4d85-8b35-400434731ebc")
-		(property "Reference" "JP6"
+		(property "Reference" "JP3"
 			(at 322.58 233.6799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9347,7 +9347,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "JP6")
+					(reference "JP3")
 					(unit 1)
 				)
 			)
@@ -9601,7 +9601,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "136b7cb1-8910-4448-8505-26378c740395")
-		(property "Reference" "R7"
+		(property "Reference" "R1"
 			(at 142.24 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9665,7 +9665,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "R7")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -9953,7 +9953,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c96d8f6-c70b-4129-b698-51445f562902")
-		(property "Reference" "C9"
+		(property "Reference" "C3"
 			(at 153.162 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10017,7 +10017,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "C9")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -10112,7 +10112,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1fe09d7f-787f-422b-bce6-55b5350352b5")
-		(property "Reference" "R27"
+		(property "Reference" "R9"
 			(at 247.65 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10174,7 +10174,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "R27")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -10892,7 +10892,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35b207a5-c156-4653-b2f0-79daf16865a0")
-		(property "Reference" "R10"
+		(property "Reference" "R2"
 			(at 142.24 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10956,7 +10956,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "R10")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -11051,7 +11051,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39233c96-4cd6-4ed9-8365-3525867f3aa5")
-		(property "Reference" "C6"
+		(property "Reference" "C2"
 			(at 153.162 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11115,7 +11115,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "C6")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -11290,7 +11290,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d37fcbf-2310-428d-9940-d9b1cab89744")
-		(property "Reference" "R30"
+		(property "Reference" "R12"
 			(at 325.12 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11352,7 +11352,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "R30")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -11449,7 +11449,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "408057d0-78bb-4178-9f1a-e1cae3600a49")
-		(property "Reference" "JP4"
+		(property "Reference" "JP1"
 			(at 314.96 200.6599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11516,7 +11516,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "JP4")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -11812,7 +11812,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48425f33-8ee9-4e29-813f-a2e71a160a0b")
-		(property "Reference" "C15"
+		(property "Reference" "C7"
 			(at 219.329 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11874,7 +11874,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "C15")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -11891,7 +11891,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "48fc06a7-1d9d-4ef5-8df0-17a362f71ca8")
-		(property "Reference" "R25"
+		(property "Reference" "R7"
 			(at 209.55 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11953,7 +11953,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "R25")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -11970,7 +11970,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4eca693a-d044-41e4-a3b6-0f682c66503d")
-		(property "Reference" "R13"
+		(property "Reference" "R5"
 			(at 144.78 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12032,7 +12032,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "R13")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -12049,7 +12049,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4fd188de-a6bd-44c2-84e5-3c252989298f")
-		(property "Reference" "R12"
+		(property "Reference" "R4"
 			(at 144.78 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12111,7 +12111,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "R12")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -12207,7 +12207,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "55837f09-687f-47c3-bdc4-b4bf52a304f0")
-		(property "Reference" "R15"
+		(property "Reference" "R6"
 			(at 144.78 198.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12269,7 +12269,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "R15")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -12365,7 +12365,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59df2c6a-c167-4411-bd4e-497788893c03")
-		(property "Reference" "R11"
+		(property "Reference" "R3"
 			(at 142.24 189.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12429,7 +12429,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "R11")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -12447,7 +12447,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a0c843c-5611-44b1-bd93-7931a3310e1f")
-		(property "Reference" "JP5"
+		(property "Reference" "JP2"
 			(at 318.77 217.1699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12514,7 +12514,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "JP5")
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -12610,7 +12610,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "658a52fd-4da3-4264-a520-89bb4be6e94a")
-		(property "Reference" "SW5"
+		(property "Reference" "SW4"
 			(at 133.35 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12672,7 +12672,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "SW5")
+					(reference "SW4")
 					(unit 1)
 				)
 			)
@@ -13394,7 +13394,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d39ec05-3d04-4931-b220-271d81feaf9b")
-		(property "Reference" "C11"
+		(property "Reference" "C4"
 			(at 153.162 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13458,7 +13458,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "C11")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -13475,7 +13475,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9190c1e6-d723-4b51-82f4-afa53fc9829a")
-		(property "Reference" "C14"
+		(property "Reference" "C6"
 			(at 219.456 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13539,7 +13539,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "C14")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -13634,7 +13634,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97ef9ca9-69b7-4778-b93a-881046ae8b93")
-		(property "Reference" "C4"
+		(property "Reference" "C1"
 			(at 138.43 46.228 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13698,7 +13698,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "C4")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -13715,7 +13715,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "986bf9cc-bd3a-4ddb-b002-3d000dbba295")
-		(property "Reference" "C12"
+		(property "Reference" "C5"
 			(at 207.01 225.552 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13779,7 +13779,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "C12")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -14188,7 +14188,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf372114-96f1-414a-b612-2eba0def29e1")
-		(property "Reference" "SW4"
+		(property "Reference" "SW3"
 			(at 133.35 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14250,7 +14250,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "SW4")
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -14267,7 +14267,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4d7668b-cb42-4dbf-a877-afc99b0e2bc2")
-		(property "Reference" "J3"
+		(property "Reference" "J2"
 			(at 129.54 58.928 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14335,7 +14335,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "J3")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -14588,7 +14588,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc2adf9e-4de0-4a72-a91e-59ac5511e856")
-		(property "Reference" "C19"
+		(property "Reference" "C8"
 			(at 316.992 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14652,7 +14652,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "C19")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -14983,7 +14983,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2ab5d7e-b440-4683-ab0f-72872ac1503b")
-		(property "Reference" "R28"
+		(property "Reference" "R10"
 			(at 273.05 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15047,7 +15047,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "R28")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -15065,7 +15065,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8e4dbea-8e67-4320-93f0-16eac8f67766")
-		(property "Reference" "R29"
+		(property "Reference" "R11"
 			(at 273.05 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15129,7 +15129,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "R29")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -15147,7 +15147,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed9f4652-8986-4881-b031-ceca48bcb6c6")
-		(property "Reference" "U4"
+		(property "Reference" "U3"
 			(at 350.1233 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15253,7 +15253,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "U4")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -15271,7 +15271,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f0efbacf-ee8d-4142-89de-a600f1fb5cac")
-		(property "Reference" "D5"
+		(property "Reference" "D1"
 			(at 151.13 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15341,7 +15341,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "D5")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -15359,7 +15359,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f1d16f30-0996-4c11-8c6f-582c2c743617")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 33.02 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15490,7 +15490,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -15737,7 +15737,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f87d37cd-a2a0-444e-b47c-10bfef318785")
-		(property "Reference" "R31"
+		(property "Reference" "R13"
 			(at 325.12 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15799,7 +15799,7 @@
 		(instances
 			(project "fr1_micro"
 				(path "/f94ee6fd-d50e-4706-9ad4-8d4255df4db9"
-					(reference "R31")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -15990,7 +15990,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "common/modules/power.kicad_sch"
+		(property "Sheetfile" "modules/power.kicad_sch"
 			(at 22.86 181.102 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16136,7 +16136,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "common/modules/comms.kicad_sch"
+		(property "Sheetfile" "modules/comms.kicad_sch"
 			(at 334.01 170.7646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16292,7 +16292,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "common/modules/sd_card.kicad_sch"
+		(property "Sheetfile" "modules/sd_card.kicad_sch"
 			(at 22.86 226.6446 0)
 			(show_name no)
 			(do_not_autoplace no)
